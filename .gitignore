@@ -1,0 +1,36 @@
+# Files Git should never track.
+# A line ending in / means "this whole folder".
+
+# --- Node.js (for when you start using npm) ---
+# Downloaded packages: huge, and anyone can recreate them with "npm install"
+node_modules/
+# npm error logs
+npm-debug.log*
+
+# --- Secrets: never commit these ---
+# .env files hold passwords and API keys
+.env
+.env.*
+# ...but an example file with no real values is fine to share
+!.env.example
+
+# --- Build output (generated, not hand-written) ---
+dist/
+build/
+
+# --- Editor settings ---
+# Personal VS Code settings...
+.vscode/*
+# ...except shared recommendations, which are useful to commit
+!.vscode/extensions.json
+
+# --- Operating system junk ---
+# Windows thumbnail cache and folder settings
+Thumbs.db
+desktop.ini
+# macOS folder metadata (in case a teammate uses a Mac)
+.DS_Store
+
+# --- Logs and temporary files ---
+*.log
+*.tmp
