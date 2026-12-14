@@ -1,0 +1,132 @@
+/* ===== Colors in one place (change these to restyle the page) ===== */
+:root {
+  --bg: #f7f7f9;
+  --card: #ffffff;
+  --text: #222831;
+  --muted: #5c6370;
+  --accent: #2563eb;
+}
+
+/* ===== Base: mobile-first (these styles are for phones) ===== */
+* {
+  box-sizing: border-box; /* padding stays inside an element's width */
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.6;
+  color: var(--text);
+  background: var(--bg);
+}
+
+h1, h2, h3 {
+  line-height: 1.2;
+}
+
+a {
+  color: var(--accent);
+}
+
+/* Every section: centered, limited width, side padding */
+main section,
+footer {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem;
+}
+
+/* ===== Header ===== */
+.hero {
+  text-align: center;
+  padding: 2.5rem 1rem 1.5rem;
+  background: var(--card);
+  border-bottom: 1px solid #e5e7eb;
+}
+
+/* Photo placeholder: a circle with initials */
+.avatar {
+  width: 120px;
+  height: 120px;
+  margin: 0 auto 1rem;
+  border-radius: 50%;
+  background: var(--accent);
+  color: #fff;
+  font-size: 2.5rem;
+  font-weight: bold;
+  display: flex;            /* center the initials */
+  align-items: center;
+  justify-content: center;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+.tagline {
+  margin: 0.25rem 0 0;
+  color: var(--muted);
+}
+
+/* ===== Skills: list shown as "pills" ===== */
+.skills {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;          /* pills move to the next line when full */
+  gap: 0.5rem;
+}
+
+.skills li {
+  background: var(--card);
+  border: 1px solid #d1d5db;
+  border-radius: 999px;
+  padding: 0.25rem 0.9rem;
+}
+
+/* ===== Project cards ===== */
+.cards {
+  display: grid;
+  gap: 1rem;                /* one column on phones */
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 1rem;
+}
+
+.card h3 {
+  margin-top: 0;
+}
+
+/* ===== Footer / contact ===== */
+footer {
+  text-align: center;
+}
+
+.contact-links {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.copyright {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+/* ===== Larger screens: tablets and desktops ===== */
+@media (min-width: 700px) {
+  .hero h1 {
+    font-size: 2.75rem;
+  }
+
+  .cards {
+    grid-template-columns: repeat(3, 1fr); /* 3 cards side by side */
+  }
+}
